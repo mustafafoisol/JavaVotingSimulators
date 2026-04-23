@@ -1,0 +1,23 @@
+#SUBMISSION STATUS:
+READY! Take a pull!
+
+# Team15: chi00068, foiso001, liu00853 
+
+### Compilation
+The project can be compiled and run through Eclipse IDE and cli.
+We are using gradle dependency manager.
+The main application can be run as Run > Java Application from Eclipse.
+The tests can be run via running gradle test.
+From cli the project can be run via: 
+./gradlew run - only run the project
+./gradlew build - will first run the tests and then build the project
+./gradlew test - only run the test cases
+
+### Reorganization of project structure
+Instead of putting all source and test files under same source folder, they are separated into src/main/java and src/test/java for better management and separation.
+
+### Test case running instructions
+Some test cases require CSV files as inputs. All CSV files are located under /testing folder. If the files are moved, appropriate file location changes are required in the test files too.
+
+### Audit file location
+Audit file is generated under the /Project1 directory. It has the format {electionType}-{Date}-{Hour-Minute}.txt. For example an OPL voting run at 10:30 am on 2022-10-10 will be named as OPL-2022-10-10-10-30.txt
